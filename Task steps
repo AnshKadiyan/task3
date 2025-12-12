@@ -15,6 +15,32 @@
 
 
 5.Review the report for vulnerabilities and severity.
+  ->Total 115 vulnerabilities detected
+  -> 0 Critical, 14 High, 12 Medium, 3 Low, 86 Info
+  -> Most High/Medium issues were related to outdated software versions (OpenJDK, FFmpeg, ImageMagick, Ruby Rack, Python Brotli, OpenSSH).
+
+
 6.Research simple fixes or mitigations for found vulnerabilities.
+  -> Updating outdated packages fixes majority of issues.
+  -> Commands used:
+      sudo apt update && sudo apt upgrade -y
+      sudo apt full-upgrade -y
+  -> Optional removal of unused packages (ImageMagick, FFmpeg, Ruby).
+  -> OpenSSH recommendation: update to latest version.
+
+
 7.Document the most critical vulnerabilities.
+  -> OpenJDK Multiple Vulnerabilities (High)
+  -> FFmpeg < 8.0 Heap Buffer Overflow (High)
+  -> ImageMagick Integer Overflow (High)
+  -. Ruby Rack Multiple Vulnerabilities (High)
+  -> Python Brotli DoS (High)
+  -> Recorded description, severity, possible impact, and fix for each.
+
+
+
 8.Take screenshots of the scan results.
+  -> uploaded a pdf file for complete scan and a screenshot
+
+
+
